@@ -1,0 +1,12 @@
+# 忽略：火绒二进制（版权归北京火绒，不进版本库）
+v5/
+v6/
+*.sys
+*.zip
+*.log
+
+# 系统/临时
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
